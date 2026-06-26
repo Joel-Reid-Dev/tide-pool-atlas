@@ -1,0 +1,19 @@
+{
+  "name": "atlas-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Atlas particle-life world gallery API",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  }
+}
